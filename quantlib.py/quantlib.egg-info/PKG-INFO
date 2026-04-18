@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: quantlib
+Version: 0.1
+Summary: code lib by Hanguk Quant
+Home-page: #
+Author: HangukQuant
+Author-email: <EMAIL_ADDRESS>
+Requires-Dist: opencv-python
+Dynamic: author
+Dynamic: author-email
+Dynamic: home-page
+Dynamic: requires-dist
+Dynamic: summary
